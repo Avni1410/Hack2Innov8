@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "854310639238",
+    "project_id": "swasthya-ai-c33d4",
+    "storage_bucket": "swasthya-ai-c33d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:854310639238:android:12e47ad11fc53b040e6307",
+        "android_client_info": {
+          "package_name": "com.example.swasthya_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaxEfEnKLk5OU_P6dlMJ1hdnQK0ODyuy8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
